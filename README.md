@@ -1,0 +1,2 @@
+Modified version of core-rs-albatross/web-client on sisou's multisig branch and made compatible with Deno, plus some hacks.
+This was built with a modified core-rs-albatross repo - and this is the build artifact.

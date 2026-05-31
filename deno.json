@@ -1,0 +1,7 @@
+{
+  "name": "nimiq-core",
+  "exports": {
+    ".": "./web/index.mjs",
+    "./types": "./web/index.d.ts"
+  }
+}
